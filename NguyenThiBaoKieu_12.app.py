@@ -44,12 +44,13 @@ def xep_loai(diem):
 df["xep_loai"] = df["Tong_ket"].apply(xep_loai)
 # Hiển thị bảng kết quả
 print(df)
-
 #4 Thống kê
 # Điểm tổng kết trung bình
 diem_trung_binh = df ["Tong_ket"].mean()
 # sinh viên co điểm cao nhât
 sinh_vien_cao_nhat = df.loc[df["Tong_ket"].idxmax()]
+#sinh viên có điểm thấp nhât
+sinh_vien_thap_nhat = df.loc[df["Tong_ket"].idxmin()]
 # sô sinh viên đạt từ 5 điểm trở lên
 so_sinh_vien_dat = (df["Tong_ket"] >=5).sum()
 # Hiển thị kêt quả thống kê
