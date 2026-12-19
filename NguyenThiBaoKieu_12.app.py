@@ -77,4 +77,4 @@ st.pyplot(fig)
 
 # 6. Họ tên và MSSV cỡ chữ nhỏ ở cuối trang
 st.divider()
-st.caption("Người tạo ứng dụng: Nguyễn Thị Bảo Kiều - MSSV: [Điền MSSV của bạn]")
+st.caption("Người tạo ứng dụng: Nguyễn Thị Bảo Kiều - MSSV: [082308013315]")
